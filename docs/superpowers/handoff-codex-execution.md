@@ -38,8 +38,8 @@ intent is unclear, not to re-litigate it.
   not yet pushed.** PR 1 bases on it, so the plan's Task 0 pushes it first. Do
   that before any `gh pr create`, or the base ref will not exist.
 - `main` is still upstream's last commit (`e8118c1`). Nothing has been built yet.
-- `private-smoke-image.jpg` sits untracked in the repo root. It is a real negative-case test
-  image. PR 3 (Task 8) moves it into `tests/fixtures/`. Do not delete it.
+- The personal negative-case image supplied during development was removed at
+  the owner's request. Use an operator-provided image outside Git for live checks.
 - `.agent/` is untracked session state. **Never commit it.**
 
 ## 3. "Ultracode" for Codex — what actually applies here

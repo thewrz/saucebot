@@ -1,0 +1,17 @@
+{
+  "search_metadata": {
+    "id": "fixture-empty-search",
+    "status": "Success",
+    "created_at": "2000-01-01 00:00:00 UTC",
+    "total_time_taken": 11.9
+  },
+  "search_parameters": {
+    "engine": "google_lens",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Distracted_boyfriend_meme.jpg",
+    "type": "exact_matches"
+  },
+  "search_information": {
+    "images_results_state": "Fully empty"
+  },
+  "error": "Google Lens hasn't returned any results for this query."
+}

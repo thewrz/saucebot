@@ -54,7 +54,7 @@ saucebot/
     watcher.py       passive on_message listener
     sauce.py         manual ?sauce command
 tests/
-  fixtures/          captured JSON responses; private-smoke-image.jpg (negative smoke image)
+  fixtures/          captured JSON responses; personal smoke images stay outside Git
 docs/superpowers/specs/
 ```
 

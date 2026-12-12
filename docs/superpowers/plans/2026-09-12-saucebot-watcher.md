@@ -59,7 +59,7 @@
 | `saucebot/exts/watcher.py` | Passive `on_message` cog |
 | `scripts/verify.sh` | Canonical local verification (lint, format, tests, audit); CI calls it |
 | `scripts/capture_serpapi_fixture.py` | Captures a real SerpApi response into `tests/fixtures/` |
-| `tests/…` | Boundary tests per module; `tests/fixtures/` holds captured JSON and `private-smoke-image.jpg` |
+| `tests/…` | Boundary tests per module; `tests/fixtures/` holds captured JSON with anonymized request metadata; personal images stay outside Git |
 | `.github/workflows/ci.yml` | Runs `scripts/verify.sh` on PRs and `main` |
 | `Dockerfile`, `compose.yml`, `.dockerignore` | Deployment |
 | `config.example.toml`, `.env.example`, `README.md`, `LICENSE` | Operator docs |
